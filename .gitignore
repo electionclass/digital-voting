@@ -1,0 +1,14 @@
+# Local secrets and credentials
+/config/config_ai.php
+/config/database.local.php
+.env
+
+# Local environment / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local logs and temporary files
+*.log
+*.tmp

@@ -1,0 +1,13 @@
+{
+  "name": "Digital Voting — Verifiable Classroom Voting",
+  "short_name": "Digital Voting",
+  "description": "Digital Voting: classroom voting with correction windows and a verification ledger.",
+  "start_url": "./dashboard.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f4",
+  "theme_color": "#641f29",
+  "icons": [
+    { "src": "assets/digitalvote-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
